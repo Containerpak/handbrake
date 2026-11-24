@@ -4,7 +4,7 @@
   "name": "HandBrake",
   "description": "Convert video from nearly any format.",
   "version": "1.11.0",
-  "image": "ghcr.io/containerpak/handbrake@sha256:946d5ff214de8810d86a3b5b443d099c8f32a6e1776fef728d5f36a50d1bebe0",
+  "image": "ghcr.io/containerpak/handbrake@sha256:bac06c06c5698ab5b6030a2f1b248abb74d6bdd3208ac88b13cd18f1f538281b",
   "binaries": [
     "/usr/bin/ghb"
   ],
